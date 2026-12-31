@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "changthang-drive",
+  "title": "羌塘无人区",
+  "summary": "从经幡旁出发，沿湖岸驶向垭口的三维驾驶场景，约 2.4 公里。",
+  "category": "三维场景",
+  "space": "creative",
+  "visibility": "private",
+  "type": "single",
+  "output": "羌塘无人区.html",
+  "entry": "index.html",
+  "cover": "preview.jpg"
+}
